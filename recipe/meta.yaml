@@ -3,7 +3,7 @@
 
 package:
   name: r-neo4r
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 36204c52981335ba41c1ed1bd8b0fc2d25f74f110ae6622fc6d61a3c72e64905
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
